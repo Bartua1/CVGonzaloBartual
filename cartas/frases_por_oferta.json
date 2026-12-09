@@ -1,0 +1,48 @@
+{
+  "_nota": "Frase de encaje con el rol concreto, una por oferta y por idioma. Editables: si cambias una, se usa la proxima vez que generes esa carta. La clave es el ID de la oferta (columna id_oferta del CSV).",
+
+  "JR10389233": {
+    "es": "Llevar esa solución RAG del prototipo a un servidor en producción en Madrid, con las pruebas superadas y la integración con la documentación técnica del Harrier, es el mismo ciclo que describe esta posición: sacar un modelo del cuaderno y dejarlo funcionando de forma fiable en el entorno operativo.",
+    "en": "Taking that RAG system from prototype to a production server in Madrid — testing completed and integrated with the Harrier technical documentation — is the same lifecycle this role describes: getting a model out of the notebook and keeping it reliably running in the operational environment."
+  },
+
+  "JR10445957": {
+    "es": "Mi forma de trabajar encaja con ese perfil práctico: en el Proyecto Fénix no entregué un cuadro de mando, sino una herramienta que los Work Package Leaders usan para analizar las causas de los conflictos y decidir sobre ellas, con gobernanza de datos personales desde el primer día.",
+    "en": "My approach matches that hands-on profile: for Project Fénix I did not deliver a dashboard, but a tool Work Package Leaders actually use to analyse the root causes of friction and act on them, with personal-data governance designed in from day one."
+  },
+
+  "JR10423915": {
+    "es": "Mi perfil de desarrollo web y backend (Python y FastAPI, APIs REST, microservicios y Docker) encaja con un producto que debe dar servicio a Spares, MRO y Training: servicios modulares, documentados y mantenibles, no solo la pantalla.",
+    "en": "My web and backend profile (Python and FastAPI, REST APIs, microservices, Docker) fits a product serving Spares, MRO and Training: modular, documented and maintainable services, not just the front end."
+  },
+
+  "JR10421642": {
+    "es": "Además de desarrollar, he asumido la entrega completa del Proyecto Fénix —diseño algorítmico, resúmenes ejecutivos, KPIs, gobernanza RGPD y manuales de usuario—, así que puedo hacerme cargo tanto de la parte técnica de liderazgo de este producto como de su adopción por los equipos.",
+    "en": "Beyond hands-on development, I have owned the full delivery of Project Fénix — algorithm design, executive summaries, KPIs, GDPR governance and user manuals — so I can take on both the technical leadership of this product and its adoption by the teams."
+  },
+
+  "JR10417763": {
+    "es": "Vengo del software donde la trazabilidad y el cumplimiento no son opcionales: en el Proyecto Fénix asumí la gobernanza de datos personales (RGPD) y la documentación oficial de usuario, y en la solución RAG del Harrier el control de versiones de la documentación técnica es parte del propio producto.",
+    "en": "I come from software where traceability and compliance are not optional: on Project Fénix I owned GDPR-compliant personal-data governance and the official user documentation, and in the Harrier RAG system keeping technical documentation under version control is part of the product itself."
+  },
+
+  "JR10420964": {
+    "es": "He construido tuberías de datos y sistemas de análisis sobre datos operativos reales —pipelines en Python con PySpark y Kafka, y soluciones de consulta sobre documentación técnica—, que es exactamente la base que necesita un sistema de mantenimiento predictivo antes de incorporar los modelos.",
+    "en": "I have built data pipelines and analytics systems on real operational data — Python pipelines with PySpark and Kafka, plus retrieval solutions over technical documentation — exactly the foundation a predictive-maintenance system needs before the models go in."
+  },
+
+  "JR10399631": {
+    "es": "Mi trabajo en Airbus combina análisis y soporte a los equipos: en el Proyecto Fénix traduje los datos de conflicto en resúmenes ejecutivos y recomendaciones que los Work Package Leaders usan a diario, y formé a los usuarios con manuales escritos por mí.",
+    "en": "My work at Airbus combines analytics with hands-on support for the teams: on Project Fénix I turned conflict data into executive summaries and recommendations the Work Package Leaders use daily, and I trained the users with manuals I wrote myself."
+  },
+
+  "JR10439166": {
+    "es": "Me muevo bien construyendo herramientas internas para equipos de ingeniería: el sistema RAG del programa Harrier es precisamente eso, una herramienta que permite a los técnicos consultar documentación crítica y gestionar modificaciones técnicas en segundos.",
+    "en": "I do well building internal tooling for engineering teams: the Harrier RAG system is exactly that — a tool that lets technicians query critical documentation and track technical modifications in seconds."
+  },
+
+  "JR10433178": {
+    "es": "He desarrollado herramientas internas para equipos técnicos: el sistema RAG del Harrier permite consultar documentación crítica y resolver dudas operativas en segundos, con gobernanza de datos y manuales de usuario incluidos.",
+    "en": "I have built internal tools for technical teams: the Harrier RAG system lets users query critical documentation and resolve operational questions in seconds, including data governance and user manuals."
+  }
+}
